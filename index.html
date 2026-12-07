@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="th" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Finish8 | รับเหมาต่อเติม ซ่อมแซม รีโนเวทครบวงจร กรุงเทพฯ และปริมณฑล</title>
+    <meta name="description" content="In Finish8 ผู้เชี่ยวชาญงานรับเหมาต่อเติม ซ่อมแซม และรีโนเวทบ้าน คอนโด อาคาร ครบวงจร พื้นที่กรุงเทพฯ และปริมณฑล ประเมินราคาฟรี ไม่ทิ้งงาน">
+    
+    <!-- Google Fonts: Prompt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            yellow: '#FFD51C',
+                            yellowHover: '#E6BE00',
+                            black: '#000000',
+                            surface: '#0D0D0D',
+                            surfaceLight: '#161616',
+                            border: 'rgba(255, 255, 255, 0.1)',
+                            borderYellow: 'rgba(255, 213, 28, 0.35)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Architectural Blueprint Grid Background & Base Typography */
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Prompt', sans-serif;
+            background-color: #000000;
+            color: #F3F4F6;
+        }
+
+        body {
+            background-color: #000000;
+            background-image: 
+                linear-gradient(to right, rgba(255, 213, 28, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 213, 28, 0.04) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+
+        /* Liquid Glass / Glassmorphism 2.0 */
+        .liquid-glass {
+            background: rgba(13, 13, 13, 0.82);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.65);
+        }
+
+        .liquid-glass-yellow {
+            background: rgba(255, 213, 28, 0.12);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 213, 28, 0.35);
+        }
+
+        /* Bento Card Architectural Styling */
+        .bento-card {
+            background: linear-gradient(145deg, #161616 0%, #0D0D0D 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .bento-card:hover {
+            border-color: rgba(255, 213, 28, 0.6);
+            transform: translateY(-3px);
+            box-shadow: 0 16px 40px -12px rgba(255, 213, 28, 0.15);
+        }
+
+        /* Page Transition Animation */
+        .page-section {
+            display: none;
+            animation: pageReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .page-section.active {
+            display: block;
+        }
+        /* ซ่อนแถบเลื่อน แต่ยังเลื่อนได้ปกติ */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE และ Edge เก่า */
+            scrollbar-width: none;     /* Firefox */
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;             /* Chrome, Safari, Edge */
+        }
+        
+        @keyframes pageReveal {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Subtle Glow Pulse for Primary CTA */
+        @keyframes yellowGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 213, 28, 0.45); }
+            50% { box-shadow: 0 0 22px 4px rgba(255, 213, 28, 0.25); }
+        }
+        .cta-glow {
+            animation: yellowGlow 2.8s infinite;
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased flex flex-col min-h-screen selection:bg-brand-yellow selection:text-black">
+
+    <!-- ==================== FLOATING LIQUID GLASS HEADER ==================== -->
+    <header class="sticky top-0 z-40 px-3 sm:px-6 pt-3 sm:pt-4">
+        <div class="max-w-7xl mx-auto liquid-glass rounded-2xl px-4 sm:px-6 py-3 flex justify-between items-center">
+            
+            <!-- Brand Logo -->
+            <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-yellow text-black rounded-xl flex items-center justify-center shadow-lg group-hover:rotate-3 transition">
+                    <i class="fas fa-hard-hat text-lg sm:text-xl"></i>
+                </div>
+                <div>
+                    <div class="flex items-center space-x-1.5">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-white">IN</span>
+                        <span class="text-lg sm:text-xl font-extrabold tracking-tight text-brand-yellow">FINISH8</span>
+                    </div>
+                    <span class="text-[10px] text-gray-400 tracking-widest uppercase block leading-none">BKK &amp; METRO RENOVATION</span>
+                </div>
+            </a>
+
+            <!-- Desktop Pill Navigation (4 Tabs) -->
+            <nav class="hidden md:flex items-center bg-black/70 p-1.5 rounded-xl border border-white/10 space-x-1">
+                <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition bg-brand-yellow text-black shadow">
+                    หน้าแรก
+                </button>
+                <button onclick="navigateTo('portfolio')" data-nav="portfolio" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition text-gray-300 hover:text-white hover:bg-white/5">
+                    ผลงานของเรา
+                </button>
+                <button onclick="navigateTo('about')" data-nav="about" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition text-gray-300 hover:text-white hover:bg-white/5">
+                    เกี่ยวกับเรา
+                </button>
+                <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition text-gray-300 hover:text-white hover:bg-white/5">
+                    ติดต่อเรา
+                </button>
+            </nav>
+
+            <!-- Desktop Right Actions -->
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="tel:0999999999" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-white border border-white/15 hover:border-brand-yellow hover:text-brand-yellow transition flex items-center space-x-2">
+                    <i class="fas fa-phone-alt text-brand-yellow text-xs"></i>
+                    <span>099-999-9999</span>
+                </a>
+                <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="bg-brand-yellow hover:bg-brand-yellowHover text-black px-4 py-2.5 rounded-xl font-bold text-sm transition flex items-center space-x-2 shadow-md">
+                    <i class="fab fa-line text-base"></i>
+                    <span>ประเมินราคาฟรี</span>
+                </a>
+            </div>
+
+            <!-- Mobile Controls -->
+            <div class="md:hidden flex items-center space-x-2">
+                <a href="tel:0999999999" aria-label="โทรด่วน" class="bg-brand-yellow text-black w-10 h-10 rounded-xl flex items-center justify-center font-bold shadow">
+                    <i class="fas fa-phone-alt text-sm"></i>
+                </a>
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="เปิดเมนู" class="w-10 h-10 rounded-xl bg-white/10 text-white hover:bg-brand-yellow hover:text-black flex items-center justify-center transition">
+                    <i id="mobile-menu-icon" class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden max-w-7xl mx-auto mt-2 liquid-glass rounded-2xl p-4 space-y-2 border border-brand-yellow/30">
+            <button onclick="navigateTo('home'); toggleMobileMenu();" data-nav="home" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-bold bg-brand-yellow text-black">
+                <i class="fas fa-home w-6"></i> หน้าแรก
+            </button>
+            <button onclick="navigateTo('portfolio'); toggleMobileMenu();" data-nav="portfolio" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-white/10">
+                <i class="fas fa-layer-group w-6 text-brand-yellow"></i> ผลงานของเรา
+            </button>
+            <button onclick="navigateTo('about'); toggleMobileMenu();" data-nav="about" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-white/10">
+                <i class="fas fa-compass-drafting w-6 text-brand-yellow"></i> เกี่ยวกับเรา
+            </button>
+            <button onclick="navigateTo('contact'); toggleMobileMenu();" data-nav="contact" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-white/10">
+                <i class="fas fa-paper-plane w-6 text-brand-yellow"></i> ติดต่อเรา
+            </button>
+            <div class="pt-2 border-t border-white/10 grid grid-cols-2 gap-2">
+                <a href="tel:0999999999" class="bg-white/10 text-white text-center py-2.5 rounded-xl text-xs font-semibold border border-white/15">
+                    <i class="fas fa-phone-alt text-brand-yellow mr-1"></i> 099-999-9999
+                </a>
+                <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="bg-brand-yellow text-black text-center py-2.5 rounded-xl text-xs font-bold">
+                    <i class="fab fa-line mr-1"></i> LINE: infinish8
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="flex-grow">
+
+        <!-- =====================================================================
+             PAGE 1: หน้าแรก (HOME - 2026-2027 BENTO ARCHITECTURE)
+        ===================================================================== -->
+        <section id="page-home" class="page-section active">
+            
+            <!-- HERO SECTION: 2 COLUMNS (LEFT 7 COLS / RIGHT 5 COLS ON DESKTOP) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                    
+                    <!-- 1. คอลัมน์ฝั่งซ้าย: MAIN HERO CARD (7 ส่วน) -->
+                    <div class="lg:col-span-7">
+                        <div class="bento-card rounded-3xl p-7 sm:p-10 h-full flex flex-col justify-between relative overflow-hidden">
+                            <!-- Ambient Yellow Glow -->
+                            <div class="absolute -top-24 -left-24 w-72 h-72 bg-brand-yellow/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                            <div class="relative z-10">
+                                <!-- Badge -->
+                                <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/35 text-brand-yellow text-xs sm:text-sm font-medium mb-6">
+                                    <span class="w-2 h-2 rounded-full bg-brand-yellow animate-pulse"></span>
+                                    <span>รับงานทั่วกรุงเทพฯ และปริมณฑล • ประเมินหน้างานฟรี</span>
+                                </div>
+
+                                <!-- Main Headline -->
+                                <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-white leading-[1.2] tracking-tight mb-5">
+                                    ยกระดับงาน<span class="text-brand-yellow">ต่อเติม ซ่อมแซม</span> และรีโนเวทครบวงจร
+                                </h1>
+
+                                <!-- Description -->
+                                <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
+                                    In Finish8 เปลี่ยนบ้านเก่าให้สวยทันสมัย ต่อเติมโครงสร้างแข็งแรงได้มาตรฐาน คุมงบชัดเจนด้วยใบเสนอราคา BOQ สัญญาโปร่งใส ไม่ทิ้งงาน
+                                </p>
+
+                                <!-- 2 Action Buttons -->
+                                <div class="flex flex-col sm:flex-row gap-3.5 mb-8">
+                                    <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" 
+                                       class="cta-glow bg-brand-yellow hover:bg-brand-yellowHover text-black px-6 py-4 rounded-2xl font-extrabold text-sm sm:text-base transition flex items-center justify-center space-x-2.5 shadow-xl">
+                                        <i class="fab fa-line text-xl"></i>
+                                        <span>ส่งรูปประเมินราคาฟรีทาง LINE</span>
+                                    </a>
+                                    <button type="button" onclick="navigateTo('portfolio')" 
+                                            class="bg-white/5 hover:bg-white/10 text-white border border-white/20 hover:border-brand-yellow px-6 py-4 rounded-2xl font-bold text-sm sm:text-base transition flex items-center justify-center space-x-2">
+                                        <span>ดูผลงานจริง</span>
+                                        <i class="fas fa-arrow-up-right-from-square text-xs text-brand-yellow"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Bottom 3-Column Stats Bar -->
+                            <div class="relative z-10 pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="bg-black/60 border border-white/10 rounded-2xl p-3.5">
+                                    <div class="text-xl sm:text-2xl font-extrabold text-brand-yellow">100%</div>
+                                    <div class="text-xs text-gray-300 mt-0.5">สัญญาชัดเจน ไม่ทิ้งงาน</div>
+                                </div>
+                                <div class="bg-black/60 border border-white/10 rounded-2xl p-3.5">
+                                    <div class="text-xl sm:text-2xl font-extrabold text-white">0 บาท</div>
+                                    <div class="text-xs text-gray-300 mt-0.5">ค่าสำรวจและประเมินราคา</div>
+                                </div>
+                                <div class="bg-black/60 border border-white/10 rounded-2xl p-3.5">
+                                    <div class="text-xl sm:text-2xl font-extrabold text-brand-yellow">กทม.+</div>
+                                    <div class="text-xs text-gray-300 mt-0.5">ครอบคลุมปริมณฑล</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. คอลัมน์ฝั่งขวา: EXPRESS REPAIR SERVICE CARD (5 ส่วน) -->
+                    <div class="lg:col-span-5">
+                        <div class="bento-card rounded-3xl p-6 sm:p-8 h-full flex flex-col justify-between border-brand-yellow/40 relative overflow-hidden">
+                            <!-- Ambient Urgent Accent -->
+                            <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-brand-yellow/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                            <div class="relative z-10">
+                                <!-- Urgent Badge -->
+                                <div class="flex items-center justify-between gap-2 mb-4">
+                                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-yellow text-black text-xs font-extrabold tracking-wide shadow">
+                                        <span class="w-2 h-2 rounded-full bg-red-600 animate-ping"></span>
+                                        <span>⚡ EXPRESS REPAIR • บริการซ่อมด่วน</span>
+                                    </div>
+                                    <span class="text-[11px] font-semibold text-brand-yellow border border-brand-yellow/30 px-2.5 py-0.5 rounded-md">
+                                        กทม. - ปริมณฑล
+                                    </span>
+                                </div>
+
+                                <!-- Urgent Headline -->
+                                <h2 class="text-2xl sm:text-[26px] font-extrabold text-white leading-tight mb-2">
+                                    แจ้งซ่อมด่วน <span class="text-brand-yellow">ทีมช่างเข้าหน้างานไว</span>
+                                </h2>
+                                <p class="text-gray-400 text-xs sm:text-sm mb-5">
+                                    เลือกอาการเสียเร่งด่วนด้านล่าง เพื่อเรียกช่างหรือส่งข้อมูลจุดซ่อมทันที:
+                                </p>
+
+                                <!-- 4 Interactive Urgent Symptoms -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-2.5 mb-5" id="urgent-issue-grid">
+                                    <!-- Option 1 (Active by default) -->
+                                    <button type="button" onclick="selectUrgentIssue(this, 'หลังคารั่ว / น้ำซึม')" 
+                                            class="urgent-chip text-left p-3.5 rounded-2xl border border-brand-yellow bg-brand-yellow text-black transition flex items-start space-x-3 shadow-md">
+                                        <div class="w-9 h-9 rounded-xl bg-black text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5">
+                                            <i class="fas fa-droplet-slash text-sm"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-sm font-extrabold leading-snug">หลังคารั่ว / น้ำซึม</div>
+                                            <div class="text-[11px] font-medium opacity-80 mt-0.5">ดาดฟ้าร้าว ผนังซึม</div>
+                                        </div>
+                                    </button>
+
+                                    <!-- Option 2 -->
+                                    <button type="button" onclick="selectUrgentIssue(this, 'ไฟฟ้าลัดวงจร / ไฟดับ')" 
+                                            class="urgent-chip text-left p-3.5 rounded-2xl border border-white/10 bg-black/70 text-white hover:border-brand-yellow/60 transition flex items-start space-x-3">
+                                        <div class="w-9 h-9 rounded-xl bg-white/10 text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5">
+                                            <i class="fas fa-bolt text-sm"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-sm font-bold leading-snug">ไฟฟ้าลัดวงจร / ไฟดับ</div>
+                                            <div class="text-[11px] text-gray-400 mt-0.5">เบรกเกอร์ตัด เดินสายด่วน</div>
+                                        </div>
+                                    </button>
+
+                                    <!-- Option 3 -->
+                                    <button type="button" onclick="selectUrgentIssue(this, 'ท่อประปาแตก / ปั๊มเสีย')" 
+                                            class="urgent-chip text-left p-3.5 rounded-2xl border border-white/10 bg-black/70 text-white hover:border-brand-yellow/60 transition flex items-start space-x-3">
+                                        <div class="w-9 h-9 rounded-xl bg-white/10 text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5">
+                                            <i class="fas fa-faucet-drip text-sm"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-sm font-bold leading-snug">ท่อประปาแตก / ปั๊มเสีย</div>
+                                            <div class="text-[11px] text-gray-400 mt-0.5">น้ำรั่วซึม ท่อตันฉุกเฉิน</div>
+                                        </div>
+                                    </button>
+
+                                    <!-- Option 4 -->
+                                    <button type="button" onclick="selectUrgentIssue(this, 'ประตู / โครงสร้างชำรุด')" 
+                                            class="urgent-chip text-left p-3.5 rounded-2xl border border-white/10 bg-black/70 text-white hover:border-brand-yellow/60 transition flex items-start space-x-3">
+                                        <div class="w-9 h-9 rounded-xl bg-white/10 text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5">
+                                            <i class="fas fa-door-open text-sm"></i>
+                                        </div>
+                                        <div>
+                                            <div class="text-sm font-bold leading-snug">ประตู / โครงสร้างชำรุด</div>
+                                            <div class="text-[11px] text-gray-400 mt-0.5">บานพับทรุด รั้วเอียง ผนังร้าว</div>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Urgent Call & LINE Action Buttons -->
+                            <div class="relative z-10 pt-4 border-t border-white/10 space-y-2.5">
+                                <a href="tel:0999999999" 
+                                   class="w-full bg-brand-yellow hover:bg-brand-yellowHover text-black font-extrabold py-3.5 px-5 rounded-2xl text-sm sm:text-base transition flex items-center justify-center space-x-2 shadow-lg">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>โทรเรียกช่างด่วน 099-999-9999</span>
+                                </a>
+                                <button type="button" onclick="goToUrgentContact()" 
+                                        class="w-full bg-white/10 hover:bg-white/15 text-white border border-brand-yellow/40 font-bold py-3 px-4 rounded-2xl text-xs sm:text-sm transition flex items-center justify-center space-x-2">
+                                    <i class="fab fa-line text-[#06C755] text-base"></i>
+                                    <span>ส่งรูปจุดซ่อมทาง LINE (ID: infinish8)</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 4 KEY STRENGTHS BENTO BAR -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bento-card rounded-2xl p-5 flex items-start space-x-4">
+                        <div class="w-11 h-11 rounded-xl bg-brand-yellow text-black flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-calculator text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base">ประเมินราคาฟรี</h3>
+                            <p class="text-xs text-gray-400 mt-1 leading-relaxed">สำรวจหน้างานจริงและทำใบเสนอราคา BOQ ชัดเจนก่อนเริ่มงาน</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card rounded-2xl p-5 flex items-start space-x-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/10 text-brand-yellow border border-brand-yellow/30 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-file-signature text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base">สัญญาชัดเจน ไม่ทิ้งงาน</h3>
+                            <p class="text-xs text-gray-400 mt-1 leading-relaxed">แบ่งงวดชำระเงินตามความคืบหน้าจริง กำหนดวันส่งมอบแน่นอน</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card rounded-2xl p-5 flex items-start space-x-4">
+                        <div class="w-11 h-11 rounded-xl bg-white/10 text-brand-yellow border border-brand-yellow/30 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-users-gear text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base">ทีมช่างมืออาชีพ</h3>
+                            <p class="text-xs text-gray-400 mt-1 leading-relaxed">ทีมช่างเฉพาะทางประสบการณ์สูง ควบคุมคุณภาพหน้างานทุกขั้นตอน</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card rounded-2xl p-5 flex items-start space-x-4">
+                        <div class="w-11 h-11 rounded-xl bg-brand-yellow text-black flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-shield-halved text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base">รับประกันผลงาน</h3>
+                            <p class="text-xs text-gray-400 mt-1 leading-relaxed">อุ่นใจหลังส่งมอบงาน ด้วยการรับประกันงานโครงสร้างและงานซ่อม</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CORE SERVICES BENTO GRID -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+                    <div>
+                        <span class="text-brand-yellow font-bold text-xs tracking-widest uppercase">CORE SERVICES // 2026-2027</span>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mt-1">บริการหลักของ In Finish8</h2>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2 md:mt-0 max-w-md">ครอบคลุมทุกงานต่อเติม ซ่อมแซม และรีโนเวท ในกรุงเทพฯ และปริมณฑล</p>
+                </div>
+
+                <!-- Asymmetric Bento Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-6 gap-5">
+                    
+                    <!-- Service 1 (3 Cols) -->
+                    <div class="md:col-span-3 bento-card rounded-3xl p-7 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-yellow text-black flex items-center justify-center text-xl font-bold">
+                                    <i class="fas fa-house-chimney-medical"></i>
+                                </div>
+                                <span class="text-xs font-semibold text-gray-400 border border-white/10 px-3 py-1 rounded-full">01 / EXTENSION</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-yellow transition">รับเหมาต่อเติมครัวและโรงจอดรถ</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                                ลงเสาเข็มไมโครไพล์มาตรฐานแยกโครงสร้างป้องกันการทรุดตัว ต่อเติมครัวไทย ครัวปูน หลังคาเมทัลชีทบุฉนวน PU โฟม ไวนิล และลานซักล้าง
+                            </p>
+                        </div>
+                        <div class="h-44 rounded-2xl overflow-hidden border border-white/10">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/161616/FFD51C?text=ต่อเติมครัวและโรงจอดรถ'" 
+                                 alt="ต่อเติมครัวและโรงจอดรถ" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+
+                    <!-- Service 2 (3 Cols) -->
+                    <div class="md:col-span-3 bento-card rounded-3xl p-7 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex justify-between items-center mb-5">
+                                <div class="w-12 h-12 rounded-2xl bg-white/10 text-brand-yellow border border-brand-yellow/30 flex items-center justify-center text-xl">
+                                    <i class="fas fa-paint-roller"></i>
+                                </div>
+                                <span class="text-xs font-semibold text-gray-400 border border-white/10 px-3 py-1 rounded-full">02 / RENOVATION</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-brand-yellow transition">รีโนเวทบ้าน ทาวน์โฮม และอาคาร</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed mb-5">
+                                พลิกโฉมบ้านมือสอง คอนโด และอาคารพาณิชย์ให้ทันสมัย กั้นห้อง ปูกระเบื้องยาง SPC ฝ้าฉาบเรียบซ่อนไฟ ทาสีภายนอก-ภายในครบชุด
+                            </p>
+                        </div>
+                        <div class="h-44 rounded-2xl overflow-hidden border border-white/10">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/161616/FFD51C?text=รีโนเวทบ้านและอาคาร'" 
+                                 alt="รีโนเวทบ้านและอาคาร" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+
+                    <!-- Service 3 (2 Cols) -->
+                    <div class="md:col-span-2 bento-card rounded-3xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl bg-brand-yellow/15 text-brand-yellow border border-brand-yellow/30 flex items-center justify-center text-lg mb-4">
+                                <i class="fas fa-droplet-slash"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">งานซ่อมแซมโครงสร้าง &amp; หลังคา</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">แก้ปัญหาหลังคารั่ว ดาดฟ้าร้าว ผนังซึม ระบบกันซึมมาตรฐาน ซ่อมพื้นทรุดและโครงสร้างรั้วบ้าน</p>
+                        </div>
+                        <button onclick="navigateTo('contact')" class="mt-5 text-brand-yellow text-xs font-bold uppercase tracking-wider inline-flex items-center hover:underline">
+                            ประเมินราคาซ่อม <i class="fas fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 4 (2 Cols) -->
+                    <div class="md:col-span-2 bento-card rounded-3xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="w-11 h-11 rounded-xl bg-brand-yellow/15 text-brand-yellow border border-brand-yellow/30 flex items-center justify-center text-lg mb-4">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">งานระบบน้ำ ไฟ และห้องน้ำ</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">เดินสายไฟใหม่ เปลี่ยนตู้คอนซูเมอร์ ติดตั้งปั๊มน้ำ-แท็งก์น้ำ เดินท่อประปา และรีโนเวทห้องน้ำ</p>
+                        </div>
+                        <button onclick="navigateTo('contact')" class="mt-5 text-brand-yellow text-xs font-bold uppercase tracking-wider inline-flex items-center hover:underline">
+                            สอบถามงานระบบ <i class="fas fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 5 (2 Cols) -->
+                    <div class="md:col-span-2 bg-brand-surfaceLight border border-brand-yellow/40 rounded-3xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="bg-brand-yellow text-black text-[10px] font-extrabold px-2.5 py-1 rounded uppercase">In Finish8 Standard</span>
+                            <h3 class="text-lg font-bold text-white mt-3 mb-3">คุมงบโปร่งใส ไม่บานปลาย</h3>
+                            <ul class="space-y-2 text-xs sm:text-sm text-gray-300">
+                                <li class="flex items-center"><i class="fas fa-check text-brand-yellow mr-2"></i> ใบเสนอราคา BOQ แยกวัสดุชัดเจน</li>
+                                <li class="flex items-center"><i class="fas fa-check text-brand-yellow mr-2"></i> ใช้วัสดุมาตรฐาน มอก.</li>
+                                <li class="flex items-center"><i class="fas fa-check text-brand-yellow mr-2"></i> อัปเดตหน้างานให้ทราบตลอด</li>
+                            </ul>
+                        </div>
+                        <button onclick="navigateTo('about')" class="mt-5 w-full bg-white/10 hover:bg-brand-yellow hover:text-black text-white text-xs font-bold py-2.5 rounded-xl transition">
+                            ดูขั้นตอนการทำงาน 4 สเต็ป
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FEATURED PROJECTS PREVIEW -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8">
+                    <div>
+                        <span class="text-brand-yellow font-bold text-xs tracking-widest uppercase">SELECTED PROJECTS</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">ตัวอย่างผลงานเด่น</h2>
+                    </div>
+                    <button onclick="navigateTo('portfolio')" class="mt-3 sm:mt-0 inline-flex items-center text-brand-yellow hover:text-white font-semibold text-sm transition">
+                        ดูผลงานทั้งหมด <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+
+                <div id="home-featured-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Rendered via JS -->
+                </div>
+            </div>
+
+            <!-- BOTTOM CTA BANNER -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="bg-brand-yellow text-black rounded-3xl p-8 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-2xl">
+                    
+                    <!-- ฝั่งข้อความ -->
+                    <div class="text-center lg:text-left">
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight mb-2.5">
+                            พร้อมเริ่มโปรเจกต์บ้านของคุณหรือยัง?
+                        </h2>
+                        <p class="text-black/80 text-sm sm:text-base font-medium leading-relaxed">
+                            ส่งรูปถ่ายหน้างานหรือแจ้งขนาดพื้นที่คร่าวๆ ให้ทีมงาน In Finish8 ประเมินราคาเบื้องต้นฟรี ไม่มีค่าใช้จ่าย
+                        </p>
+                    </div>
+
+                    <!-- ฝั่งปุ่มกด -->
+                    <div class="flex flex-col sm:flex-row items-center gap-3.5 w-full lg:w-auto shrink-0">
+                        <a href="tel:0999999999" class="w-full sm:w-auto whitespace-nowrap bg-black text-brand-yellow hover:bg-neutral-900 px-6 py-4 rounded-2xl font-bold text-sm sm:text-base transition flex items-center justify-center gap-2.5 shadow-md">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>โทร 099-999-9999</span>
+                        </a>
+                        <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto whitespace-nowrap bg-white text-black hover:bg-gray-100 px-6 py-4 rounded-2xl font-bold text-sm sm:text-base transition flex items-center justify-center gap-2.5 shadow-md">
+                            <i class="fab fa-line text-[#06C755] text-xl"></i>
+                            <span>LINE: infinish8</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             PAGE 2: ผลงานของเรา (PORTFOLIO)
+        ===================================================================== -->
+        <section id="page-portfolio" class="page-section">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+                
+                <!-- Header & Filter Card -->
+                <div class="bento-card rounded-3xl p-8 sm:p-10 text-center mb-10 relative overflow-hidden">
+                    <span class="text-brand-yellow font-bold text-xs tracking-widest uppercase">PORTFOLIO ARCHIVE</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-3">ผลงานของเรา</h1>
+                    <p class="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base">
+                        รวมผลงานต่อเติม ซ่อมแซม และรีโนเวทจริงในพื้นที่กรุงเทพฯ และปริมณฑล คลิกที่การ์ดผลงานเพื่อดูรายละเอียดขอบเขตงาน
+                    </p>
+
+                    <!-- Category Filter Pills -->
+                    <div class="flex flex-wrap justify-center gap-2 mt-7">
+                        <button onclick="filterPortfolio('all')" data-filter="all" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-brand-yellow text-black shadow transition">
+                            ทั้งหมด
+                        </button>
+                        <button onclick="filterPortfolio('ต่อเติม')" data-filter="ต่อเติม" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-white/5 text-gray-300 hover:bg-white/15 border border-white/10 transition">
+                            ต่อเติม
+                        </button>
+                        <button onclick="filterPortfolio('รีโนเวท')" data-filter="รีโนเวท" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-white/5 text-gray-300 hover:bg-white/15 border border-white/10 transition">
+                            รีโนเวท
+                        </button>
+                        <button onclick="filterPortfolio('ซ่อมแซม')" data-filter="ซ่อมแซม" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-white/5 text-gray-300 hover:bg-white/15 border border-white/10 transition">
+                            ซ่อมแซม
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Rendered dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             PAGE 3: เกี่ยวกับเรา (ABOUT US)
+        ===================================================================== -->
+        <section id="page-about" class="page-section">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+                
+                <!-- Top Intro Bento -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
+                    <div class="lg:col-span-6 bento-card rounded-3xl p-7 sm:p-10 flex flex-col justify-center">
+                        <span class="text-brand-yellow font-bold text-xs tracking-widest uppercase">ABOUT IN FINISH8</span>
+                        <h1 class="text-2xl sm:text-4xl font-extrabold text-white mt-2 mb-5 leading-tight">
+                            มาตรฐานงานรับเหมาที่ยึดมั่นใน <span class="text-brand-yellow">"ความซื่อสัตย์และคุณภาพงาน"</span>
+                        </h1>
+                        <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">
+                            <strong>In Finish8</strong> ให้บริการรับเหมาต่อเติม ซ่อมแซม และรีโนเวทครบวงจรในพื้นที่กรุงเทพฯ และปริมณฑล เราใส่ใจทุกรายละเอียดตั้งแต่งานเสาเข็มฐานราก โครงสร้างหลังคา งานระบบน้ำไฟ ไปจนถึงการเก็บสีส่งมอบ
+                        </p>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            หมดกังวลเรื่องผู้รับเหมาทิ้งงานหรืองบบานปลาย เพราะเราทำใบเสนอราคา (BOQ) แจกแจงรายละเอียดวัสดุชัดเจน แบ่งชำระตามงวดงานจริง และมีรับประกันผลงานหลังส่งมอบ
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
+                            <div class="bg-black/60 p-4 rounded-2xl border border-white/10">
+                                <div class="text-2xl font-extrabold text-brand-yellow">150+</div>
+                                <div class="text-xs text-gray-400 mt-0.5">โครงการที่ส่งมอบสำเร็จ</div>
+                            </div>
+                            <div class="bg-black/60 p-4 rounded-2xl border border-white/10">
+                                <div class="text-2xl font-extrabold text-white">100%</div>
+                                <div class="text-xs text-gray-400 mt-0.5">รับประกันผลงานตามสัญญา</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 bento-card rounded-3xl overflow-hidden relative min-h-[340px]">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=80" 
+                             onerror="this.src='https://placehold.co/1000x750/161616/FFD51C?text=In+Finish8+Engineering+Team'" 
+                             alt="ทีมงานวิศวกรและช่าง In Finish8" class="w-full h-full object-cover opacity-85">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 liquid-glass p-5 rounded-2xl">
+                            <div class="text-brand-yellow font-bold text-sm">มาตรฐานการทำงาน In Finish8</div>
+                            <p class="text-xs text-gray-200 mt-1">ตรวจเช็กหน้างานโดยทีมงานผู้เชี่ยวชาญ พร้อมอัปเดตความคืบหน้าให้เจ้าของบ้านทราบตลอดโครงการ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4-Step Work Process Bento -->
+                <div class="mb-6">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-6">ขั้นตอนการทำงาน 4 ขั้นตอนโปร่งใส</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="bento-card rounded-3xl p-6">
+                            <span class="inline-block bg-brand-yellow text-black font-extrabold text-xs px-3 py-1 rounded-lg mb-4">STEP 01</span>
+                            <h3 class="text-lg font-bold text-white mb-2">สำรวจหน้างานฟรี</h3>
+                            <p class="text-sm text-gray-400">นัดหมายดูพื้นที่จริง วัดขนาด และรับฟังความต้องการเพื่อแนะนำแนวทางที่เหมาะสม</p>
+                        </div>
+                        <div class="bento-card rounded-3xl p-6">
+                            <span class="inline-block bg-white/10 text-brand-yellow border border-brand-yellow/30 font-extrabold text-xs px-3 py-1 rounded-lg mb-4">STEP 02</span>
+                            <h3 class="text-lg font-bold text-white mb-2">เสนอราคา BOQ</h3>
+                            <p class="text-sm text-gray-400">แจกแจงรายการวัสดุและค่าแรงอย่างละเอียด ปรับรูปแบบให้ตรงกับงบประมาณได้</p>
+                        </div>
+                        <div class="bento-card rounded-3xl p-6">
+                            <span class="inline-block bg-brand-yellow text-black font-extrabold text-xs px-3 py-1 rounded-lg mb-4">STEP 03</span>
+                            <h3 class="text-lg font-bold text-white mb-2">ทำสัญญาเริ่มงาน</h3>
+                            <p class="text-sm text-gray-400">เซ็นสัญญาว่าจ้าง แบ่งงวดจ่ายตามความคืบหน้าจริง ทีมช่างเข้าทำงานตรงเวลา</p>
+                        </div>
+                        <div class="bento-card rounded-3xl p-6">
+                            <span class="inline-block bg-white/10 text-brand-yellow border border-brand-yellow/30 font-extrabold text-xs px-3 py-1 rounded-lg mb-4">STEP 04</span>
+                            <h3 class="text-lg font-bold text-white mb-2">ตรวจรับและรับประกัน</h3>
+                            <p class="text-sm text-gray-400">ตรวจรับความเรียบร้อยร่วมกัน เก็บทำความสะอาดหน้างาน พร้อมรับประกันผลงาน</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             PAGE 4: ติดต่อเรา (CONTACT US)
+        ===================================================================== -->
+        <section id="page-contact" class="page-section">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                    
+                    <!-- Contact Info Column (5 Cols) -->
+                    <div class="lg:col-span-5">
+                        <div class="bento-card rounded-3xl p-7 h-full">
+                            <span class="text-brand-yellow font-bold text-xs tracking-widest uppercase">DIRECT CONTACT</span>
+                            <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-1 mb-3">ติดต่อ In Finish8</h1>
+                            <p class="text-sm text-gray-400 mb-6">นัดดูหน้างานหรือส่งรูปประเมินราคาฟรี ให้บริการพื้นที่กรุงเทพฯ และปริมณฑล</p>
+
+                            <div class="space-y-3.5">
+                                <a href="tel:0999999999" class="flex items-center p-4 rounded-2xl bg-brand-yellow text-black hover:bg-brand-yellowHover transition group">
+                                    <div class="w-11 h-11 rounded-xl bg-black text-brand-yellow flex items-center justify-center text-lg mr-4 shrink-0">
+                                        <i class="fas fa-phone-alt"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-semibold opacity-80">โทรศัพท์สายตรง (คลิกเพื่อโทร)</div>
+                                        <div class="text-lg font-extrabold">099-999-9999</div>
+                                    </div>
+                                </a>
+
+                                <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="flex items-center p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+                                    <div class="w-11 h-11 rounded-xl bg-[#06C755] text-white flex items-center justify-center text-2xl mr-4 shrink-0">
+                                        <i class="fab fa-line"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs text-gray-400">แชท LINE ส่งรูปประเมินราคา</div>
+                                        <div class="text-base font-bold text-white">LINE ID: <span class="text-brand-yellow">infinish8</span></div>
+                                    </div>
+                                </a>
+
+                                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-start">
+                                    <div class="w-11 h-11 rounded-xl bg-brand-yellow/15 text-brand-yellow flex items-center justify-center text-lg mr-4 shrink-0">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs text-gray-400">พื้นที่ให้บริการหลัก</div>
+                                        <div class="text-sm font-bold text-white">กรุงเทพมหานคร และปริมณฑล</div>
+                                        <p class="text-xs text-gray-400 mt-1">นนทบุรี, ปทุมธานี, สมุทรปราการ, สมุทรสาคร, นครปฐม</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Map Bento (7 Cols) -->
+                    <div class="lg:col-span-7">
+                        <div class="bento-card rounded-3xl p-5 sm:p-6 h-full flex flex-col">
+                            <div class="flex flex-wrap items-center justify-between gap-2 px-1 pb-4">
+                                <span class="text-sm font-bold text-white">
+                                    <i class="fas fa-location-dot text-brand-yellow mr-2"></i>พื้นที่ให้บริการ: กรุงเทพมหานคร และปริมณฑล
+                                </span>
+                                <span class="text-xs text-brand-yellow font-semibold shrink-0">นัดดูหน้างานฟรี</span>
+                            </div>
+                            <div class="w-full flex-1 min-h-[280px] rounded-2xl overflow-hidden border border-white/10">
+                                <iframe 
+                                    title="แผนที่พื้นที่ให้บริการ In Finish8 กรุงเทพฯ และปริมณฑล"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248057.49866466335!2d100.49302445!3d13.72459955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d6032280d61f3%3A0x10100b25de24820!2z4LiB4Lij4Li44LiH4LmA4LiX4Lie4Lih4Lir4Liy4LiZ4LiE4Lij!5e0!3m2!1sth!2sth!4v1700000000000!5m2!1sth!2sth" 
+                                    width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>  
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event)">
+        <div class="bg-brand-surfaceLight border border-brand-yellow/40 rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl max-h-[90vh] overflow-y-auto no-scrollbar">
+            <div class="relative h-72 sm:h-96 md:h-[440px] bg-black">
+                <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+
+                <button type="button" id="modal-prev-btn" onclick="changeModalSlide(-1)" aria-label="รูปก่อนหน้า"
+                        class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/75 hover:bg-brand-yellow hover:text-black text-white rounded-full flex items-center justify-center transition">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button type="button" id="modal-next-btn" onclick="changeModalSlide(1)" aria-label="รูปถัดไป"
+                        class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/75 hover:bg-brand-yellow hover:text-black text-white rounded-full flex items-center justify-center transition">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <button type="button" onclick="closeProjectModal()" aria-label="ปิดหน้าต่าง"
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/80 hover:bg-brand-yellow hover:text-black text-white rounded-full flex items-center justify-center transition">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <span id="modal-category" class="absolute bottom-4 left-4 bg-brand-yellow text-black text-xs font-extrabold px-3 py-1.5 rounded-lg shadow"></span>
+                <span id="modal-slide-counter" class="hidden absolute bottom-4 right-4 bg-black/80 text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/15"></span>
+            </div>
+
+            <div id="modal-dots" class="hidden justify-center gap-2 pt-3.5 px-6"></div>
+
+            <div class="p-6 sm:p-8">
+                <div class="text-xs text-brand-yellow font-semibold mb-1.5">
+                    <i class="fas fa-map-marker-alt mr-1"></i> <span id="modal-location"></span>
+                </div>
+                <h3 id="modal-title" class="text-xl sm:text-2xl font-bold text-white mb-3"></h3>
+                <p id="modal-desc" class="text-sm text-gray-300 leading-relaxed mb-5"></p>
+                
+                <div class="bg-black/70 border border-white/10 p-4 rounded-2xl mb-6">
+                    <h4 class="text-xs font-bold text-brand-yellow uppercase tracking-wider mb-2">ขอบเขตการดำเนินงาน:</h4>
+                    <ul id="modal-scope" class="text-xs sm:text-sm text-gray-300 space-y-1.5 list-disc list-inside"></ul>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="flex-1 bg-brand-yellow hover:bg-brand-yellowHover text-black font-bold text-center py-3.5 rounded-xl text-sm transition">
+                        <i class="fab fa-line mr-1.5"></i> สนใจทำแบบนี้ / ขอประเมินราคา
+                    </a>
+                    <button type="button" onclick="closeProjectModal()" class="px-6 py-3.5 rounded-xl border border-white/15 text-gray-300 hover:bg-white/10 text-sm font-medium transition">
+                        ปิดหน้าต่าง
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-brand-surface border-t border-white/10 text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2.5 mb-3">
+                        <div class="w-8 h-8 bg-brand-yellow text-black rounded-lg flex items-center justify-center font-bold">
+                            <i class="fas fa-hard-hat text-sm"></i>
+                        </div>
+                        <span class="text-xl font-extrabold text-white">IN <span class="text-brand-yellow">FINISH8</span></span>
+                    </div>
+                    <p class="text-sm text-gray-400 max-w-md leading-relaxed mb-4">
+                        ผู้เชี่ยวชาญงานรับเหมาต่อเติม ซ่อมแซม และรีโนเวทครบวงจร พื้นที่กรุงเทพฯ และปริมณฑล ประเมินหน้างานฟรี สัญญาชัดเจน ไม่ทิ้งงาน
+                    </p>
+                    <div class="flex flex-wrap gap-3 text-xs">
+                        <a href="tel:0999999999" class="bg-white/5 hover:bg-brand-yellow hover:text-black text-white px-3.5 py-2 rounded-lg border border-white/10 font-semibold transition">
+                            <i class="fas fa-phone-alt mr-1.5"></i> 099-999-9999
+                        </a>
+                        <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="bg-white/5 hover:bg-brand-yellow hover:text-black text-white px-3.5 py-2 rounded-lg border border-white/10 font-semibold transition">
+                            <i class="fab fa-line mr-1.5 text-[#06C755]"></i> LINE: infinish8
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">เมนูหลัก</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="navigateTo('home')" class="hover:text-brand-yellow transition">หน้าแรก (Home)</button></li>
+                        <li><button onclick="navigateTo('portfolio')" class="hover:text-brand-yellow transition">ผลงานของเรา (Portfolio)</button></li>
+                        <li><button onclick="navigateTo('about')" class="hover:text-brand-yellow transition">เกี่ยวกับเรา (About Us)</button></li>
+                        <li><button onclick="navigateTo('contact')" class="hover:text-brand-yellow transition">ติดต่อเรา (Contact Us)</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">พื้นที่ให้บริการ</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>• กรุงเทพมหานคร (ทุกเขต)</li>
+                        <li>• นนทบุรี / ปทุมธานี</li>
+                        <li>• สมุทรปราการ / สมุทรสาคร</li>
+                        <li>• นครปฐม</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026–2027 In Finish8. All Rights Reserved.</p>
+                <p class="mt-2 sm:mt-0 text-gray-400">รับเหมาต่อเติม • ซ่อมแซม • รีโนเวทครบวงจร</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING ACTION BUTTONS (BOTTOM RIGHT) ==================== -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col space-y-2.5">
+        <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" aria-label="แชท LINE"
+           class="cta-glow flex items-center bg-brand-yellow hover:bg-brand-yellowHover text-black font-extrabold rounded-2xl shadow-2xl p-3.5 sm:px-5 sm:py-3 transition">
+            <i class="fab fa-line text-2xl sm:text-xl"></i>
+            <span class="hidden sm:inline-block ml-2 text-sm">LINE: infinish8</span>
+        </a>
+        <a href="tel:0999999999" aria-label="โทรด่วน"
+           class="liquid-glass hover:border-brand-yellow text-white font-bold rounded-2xl shadow-2xl p-3.5 sm:px-5 sm:py-3 flex items-center transition">
+            <i class="fas fa-phone-alt text-brand-yellow text-xl sm:text-base"></i>
+            <span class="hidden sm:inline-block ml-2 text-sm">099-999-9999</span>
+        </a>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Selected Urgent Issue State
+        let selectedUrgentIssue = 'หลังคารั่ว / น้ำซึม';
+
+        // Select Urgent Symptom in Hero Right Card
+        function selectUrgentIssue(buttonEl, issueName) {
+            selectedUrgentIssue = issueName;
+            document.querySelectorAll('.urgent-chip').forEach(chip => {
+                chip.className = 'urgent-chip text-left p-3.5 rounded-2xl border border-white/10 bg-black/70 text-white hover:border-brand-yellow/60 transition flex items-start space-x-3';
+                const iconBox = chip.querySelector('div:first-child');
+                if (iconBox) {
+                    iconBox.className = 'w-9 h-9 rounded-xl bg-white/10 text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5';
+                }
+                const subText = chip.querySelector('div:last-child div:last-child');
+                if (subText) {
+                    subText.className = 'text-[11px] text-gray-400 mt-0.5';
+                }
+            });
+
+            buttonEl.className = 'urgent-chip text-left p-3.5 rounded-2xl border border-brand-yellow bg-brand-yellow text-black transition flex items-start space-x-3 shadow-md';
+            const activeIconBox = buttonEl.querySelector('div:first-child');
+            if (activeIconBox) {
+                activeIconBox.className = 'w-9 h-9 rounded-xl bg-black text-brand-yellow flex items-center justify-center flex-shrink-0 mt-0.5';
+            }
+            const activeSubText = buttonEl.querySelector('div:last-child div:last-child');
+            if (activeSubText) {
+                activeSubText.className = 'text-[11px] font-medium opacity-80 mt-0.5';
+            }
+        }
+
+        // Send Selected Urgent Issue to Contact Form & Copy Summary
+        function goToUrgentContact() {
+            navigateTo('contact');
+            const serviceSelect = document.getElementById('service-type');
+            const detailsBox = document.getElementById('project-details');
+            const urgentBadge = document.getElementById('urgent-badge-indicator');
+
+            if (serviceSelect) {
+                serviceSelect.value = 'บริการซ่อมด่วน (แก้ไขปัญหาเร่งด่วน)';
+            }
+            if (detailsBox) {
+                detailsBox.value = `[แจ้งซ่อมด่วน] อาการ: ${selectedUrgentIssue} — ต้องการให้ทีมช่างเข้าหน้างานด่วน`;
+            }
+            if (urgentBadge) {
+                urgentBadge.classList.remove('hidden');
+            }
+        }
+
+        // Portfolio Data
+        const projectsData = [
+            {
+                id: 1,
+                title: "ต่อเติมครัวหลังบ้านสไตล์โมเดิร์น ลงเสาเข็มไมโครไพล์",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Tables/E-4_.jpg",
+                gallery: [
+                    "All_img/img_Tables/E-4_.jpg",
+                    "All_img/img_Tables/E-8_.jpg",
+                    "All_img/img_Tables/E-11_.jpg",
+                    "All_img/img_Tables/E-23_.jpg"
+                ],
+                description: "งานต่อเติมครัวปูนหลังบ้านขนาด 2.5 x 6 เมตร ลงเสาเข็มไมโครไพล์ป้องกันการทรุดตัว ก่อเคาน์เตอร์ครัวปูนปูกระเบื้องแกรนิตโต้ พร้อมระบบดูดควันและช่องแสงธรรมชาติ",
+                scope: [
+                    "งานเสาเข็มและฐานรากโครงสร้างแยกส่วนกับตัวบ้าน",
+                    "งานก่อฉาบผนังและติดตั้งหน้าต่างบานเลื่อนอลูมิเนียมดำ",
+                    "งานปูกระเบื้องพื้นและผนังกันเปื้อน พร้อมเคาน์เตอร์ครัวปูน",
+                    "เดินระบบท่อน้ำดี น้ำทิ้ง ถังดักไขมัน และปลั๊กไฟเฉพาะจุด"
+                ]
+            },
+            {
+                id: 2,
+                title: "รีโนเวททาวน์โฮม 3 ชั้น ปรับโฉมใหม่ทั้งหลัง",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Law/E-89_.jpg",
+                gallery: [
+                    "All_img/img_Law/E-89_.jpg",
+                    "All_img/img_Law/E-87_.jpg",
+                    "All_img/img_Law/E-81_.jpg",
+                    "All_img/img_Law/E-90_.jpg",
+                    "All_img/img_Law/E-86_.jpg",
+                    "All_img/img_Law/E-93_.jpg"
+                ],
+                description: "รีโนเวททาวน์โฮมเก่าอายุกว่า 15 ปี ให้กลายเป็นโฮมออฟฟิศและที่พักอาศัยสไตล์โมเดิร์น รื้อพื้นเดิมปูกระเบื้องยาง SPC ทำฝ้าฉาบเรียบซ่อนไฟ และทาสีใหม่ทั้งหลัง",
+                scope: [
+                    "รื้อถอนพื้นเดิมและปูกระเบื้องยางลายไม้ SPC ทั้ง 3 ชั้น",
+                    "ทำฝ้าเพดานฉาบเรียบใหม่ พร้อมเดินระบบไฟ LED ดาวน์ไลท์",
+                    "รีโนเวทห้องน้ำใหม่ทั้งหมด 3 ห้อง เปลี่ยนสุขภัณฑ์ใหม่",
+                    "ทาสีภายนอกและภายในด้วยสีเช็ดล้างเกรดพรีเมียม"
+                ]
+            },
+            {
+                id: 3,
+                title: "ต่อเติมหลังคาโรงจอดรถหน้าบ้าน โครงเหล็กกล่อง",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_chairblue/E-45_.jpg",
+                gallery: [
+                    "All_img/img_chairblue/E-45_.jpg",
+                    "All_img/img_chairblue/E-46_.jpg",
+                    "All_img/img_chairblue/E-61_.jpg",
+                    "All_img/img_chairblue/E-62_.jpg",
+                ],
+                description: "ต่อเติมหลังคาโรงจอดรถหน้าบ้านขนาด 5.5 x 6 เมตร โครงสร้างเหล็กกล่องพ่นสีกันสนิมสีดำด้าน มุงแผ่นเมทัลชีทบุฉนวน PU โฟม ลดเสียงดังและกันความร้อน",
+                scope: [
+                    "งานโครงสร้างเสาเหล็กและจันทันพ่นสีกันสนิม 2 ชั้น",
+                    "มุงหลังคาเมทัลชีทบุฉนวนกันความร้อน PU โฟมหนา 1 นิ้ว",
+                    "ติดตั้งรางน้ำฝนสแตนเลสซ่อนรูปและท่อระบายน้ำลงบ่อพัก",
+                    "เทพื้นคอนกรีตเสริมเหล็กและปูกระเบื้องกันลื่นสำหรับจอดรถ"
+                ]
+            },
+            {
+                id: 4,
+                title: "ซ่อมแซมหลังคารั่วซึม ดาดฟ้าร้าว และระบบกันซึม",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Acc/E-64_.jpg",
+                gallery: [
+                    "All_img/img_Acc/E-64_.jpg",
+                    "All_img/img_Acc/E-68_.jpg",
+                    "All_img/img_Acc/E-77_.jpg",
+                    "All_img/img_Acc/E-74_.jpg"
+                ],
+                description: "แก้ไขปัญหาน้ำรั่วซึมบริเวณรอยต่อหลังคาและพื้นดาดฟ้าอาคารพาณิชย์ สกัดรอยแตกร้าว อุดโป๊วด้วยโพลียูรีเทน และทาระบบกันซึมอะคริลิกเสริมแผ่นไฟเบอร์ 3 ชั้น",
+                scope: [
+                    "ตรวจสอบจุดรั่วซึมและสกัดเปิดหน้าปูนบริเวณรอยร้าว",
+                    "อุดรอยต่อด้วยวัสดุยืดหยุ่นสูง (PU Sealant)",
+                    "ทาระบบกันซึมดาดฟ้าเสริมตาข่ายไฟเบอร์เมช 3 เที่ยว",
+                    "ซ่อมฝ้าเพดานภายในที่เสียหายจากคราบน้ำและทาสีเก็บงาน"
+                ]
+            },
+            {
+                id: 5,
+                title: "รีโนเวทคอนโดมิเนียม 2 ห้องนอน สไตล์โมเดิร์น",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Hextiles/E-126_.jpg",
+                gallery: [
+                    "All_img/img_Hextiles/E-100_.jpg",
+                    "All_img/img_Hextiles/E-120_.jpg",
+                    "All_img/img_Hextiles/E-126_.jpg",
+                    "All_img/img_Hextiles/E-128_.jpg",
+                    "All_img/img_Hextiles/E-111_.jpg"
+                ],
+                description: "ปรับปรุงห้องชุดคอนโดมิเนียมขนาด 55 ตร.ม. กั้นผนังเบาเพิ่มสัดส่วนห้องทำงาน เปลี่ยนกระเบื้องห้องน้ำและห้องครัวใหม่ทั้งหมด พร้อมเดินระบบไฟฟ้าใหม่",
+                scope: [
+                    "งานกั้นผนังเบาแผ่นยิปซั่มพร้อมฉนวนกันเสียง",
+                    "ปูกระเบื้องพื้นและผนังห้องครัว-ห้องน้ำใหม่",
+                    "เดินสายไฟและติดตั้งโคมไฟตกแต่งตามจุดใช้งาน",
+                    "ทาสีภายในใหม่ทั้งหมด ป้องกันฝุ่นละอองตามระเบียบอาคาร"
+                ]
+            },
+            {
+                id: 6,
+                title: "ซ่อมแซมผนังแตกร้าว ทรุดตัว และปรับปรุงรั้วบ้าน",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Meetroom/E-160_.jpg",
+                gallery: [
+                    "All_img/img_Meetroom/E-162_.jpg",
+                    "All_img/img_Meetroom/E-163_.jpg",
+                    "All_img/img_Meetroom/E-167_.jpg",
+                    "All_img/img_Meetroom/E-172_.jpg"
+                ],
+                description: "ซ่อมแซมกำแพงรั้วบ้านที่เอียงและแตกร้าวจากการทรุดตัวของดิน เสริมโครงสร้างคานคอดิน ก่อฉาบใหม่ ติดตั้งระแนงเหล็กบังตา และทาสีใหม่ทั้งแนวรั้ว",
+                scope: [
+                    "รื้อถอนแนวกำแพงส่วนที่เสียหายและปรับระดับฐานราก",
+                    "ก่ออิฐมวลเบา ฉาบเรียบ และเสริมเหล็กหนวดกุ้งยึดเสา",
+                    "ติดตั้งระแนงเหล็กกล่องพ่นสีกันสนิมเพิ่มความเป็นส่วนตัว",
+                    "ทาสีรองพื้นปูนเก่าและสีทับหน้าทนทานต่อแดดฝน"
+                ]
+            },
+            {
+                id: 7,
+                title: "ซ่อมแซมผนังแตกร้าว ทรุดตัว และปรับปรุงรั้วบ้าน",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_recstu/E-180_.jpg",
+                gallery: [
+                    "All_img/img_recstu/E-188_.jpg",
+                    "All_img/img_recstu/E-189_.jpg",
+                    "All_img/img_recstu/E-180_.jpg",
+                    "All_img/img_recstu/E-192_.jpg",
+                    "All_img/img_recstu/E-200_.jpg",
+                    "All_img/img_recstu/E-205_.jpg"
+                ],
+                description: "ซ่อมแซมกำแพงรั้วบ้านที่เอียงและแตกร้าวจากการทรุดตัวของดิน เสริมโครงสร้างคานคอดิน ก่อฉาบใหม่ ติดตั้งระแนงเหล็กบังตา และทาสีใหม่ทั้งแนวรั้ว",
+                scope: [
+                    "รื้อถอนแนวกำแพงส่วนที่เสียหายและปรับระดับฐานราก",
+                    "ก่ออิฐมวลเบา ฉาบเรียบ และเสริมเหล็กหนวดกุ้งยึดเสา",
+                    "ติดตั้งระแนงเหล็กกล่องพ่นสีกันสนิมเพิ่มความเป็นส่วนตัว",
+                    "ทาสีรองพื้นปูนเก่าและสีทับหน้าทนทานต่อแดดฝน"
+                ]
+            },
+            {
+                id: 8,
+                title: "ซ่อมแซมผนังแตกร้าว ทรุดตัว และปรับปรุงรั้วบ้าน",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Nurse/E-220_.jpg",
+                gallery: [
+                    "All_img/img_Nurse/E-220_.jpg",
+                    "All_img/img_Nurse/E-224_.jpg",
+                    "All_img/img_Nurse/E-225_.jpg",
+                    "All_img/img_Nurse/E-234_.jpg",
+                    "All_img/img_Nurse/E-236_.jpg",
+                    "All_img/img_Nurse/E-241_.jpg",
+                    "All_img/img_Nurse/E-253_.jpg",
+                ],
+                description: "ซ่อมแซมกำแพงรั้วบ้านที่เอียงและแตกร้าวจากการทรุดตัวของดิน เสริมโครงสร้างคานคอดิน ก่อฉาบใหม่ ติดตั้งระแนงเหล็กบังตา และทาสีใหม่ทั้งแนวรั้ว",
+                scope: [
+                    "รื้อถอนแนวกำแพงส่วนที่เสียหายและปรับระดับฐานราก",
+                    "ก่ออิฐมวลเบา ฉาบเรียบ และเสริมเหล็กหนวดกุ้งยึดเสา",
+                    "ติดตั้งระแนงเหล็กกล่องพ่นสีกันสนิมเพิ่มความเป็นส่วนตัว",
+                    "ทาสีรองพื้นปูนเก่าและสีทับหน้าทนทานต่อแดดฝน"
+                ]
+            },
+            {
+                id: 9,
+                title: "ซ่อมแซมผนังแตกร้าว ทรุดตัว และปรับปรุงรั้วบ้าน",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Toilet/E-292_.jpg",
+                gallery: [
+                    "All_img/img_Toilet/E-284_.jpg",
+                    "All_img/img_Toilet/E-285_.jpg",
+                    "All_img/img_Toilet/E-292_.jpg",
+                    "All_img/img_Toilet/E-289_.jpg",
+                    "All_img/img_Toilet/E-293_.jpg",
+                    "All_img/img_Toilet/E-294_.jpg"
+                ],
+                description: "ซ่อมแซมกำแพงรั้วบ้านที่เอียงและแตกร้าวจากการทรุดตัวของดิน เสริมโครงสร้างคานคอดิน ก่อฉาบใหม่ ติดตั้งระแนงเหล็กบังตา และทาสีใหม่ทั้งแนวรั้ว",
+                scope: [
+                    "รื้อถอนแนวกำแพงส่วนที่เสียหายและปรับระดับฐานราก",
+                    "ก่ออิฐมวลเบา ฉาบเรียบ และเสริมเหล็กหนวดกุ้งยึดเสา",
+                    "ติดตั้งระแนงเหล็กกล่องพ่นสีกันสนิมเพิ่มความเป็นส่วนตัว",
+                    "ทาสีรองพื้นปูนเก่าและสีทับหน้าทนทานต่อแดดฝน"
+                ]
+            },
+            {
+                id: 10,
+                title: "ซ่อมแซมผนังแตกร้าว ทรุดตัว และปรับปรุงรั้วบ้าน",
+                category: "รีโนเวท",
+                location: "มหาวิทยาลัยหอการค้าไทย, กรุงเทพฯ",
+                image: "All_img/img_Tunnel/E-299_.jpg",
+                gallery: [
+                    "All_img/img_Tunnel/E-298_.jpg",
+                    "All_img/img_Tunnel/E-307_.jpg",
+                    "All_img/img_Tunnel/E-308_.jpg"
+                ],
+                description: "ซ่อมแซมกำแพงรั้วบ้านที่เอียงและแตกร้าวจากการทรุดตัวของดิน เสริมโครงสร้างคานคอดิน ก่อฉาบใหม่ ติดตั้งระแนงเหล็กบังตา และทาสีใหม่ทั้งแนวรั้ว",
+                scope: [
+                    "รื้อถอนแนวกำแพงส่วนที่เสียหายและปรับระดับฐานราก",
+                    "ก่ออิฐมวลเบา ฉาบเรียบ และเสริมเหล็กหนวดกุ้งยึดเสา",
+                    "ติดตั้งระแนงเหล็กกล่องพ่นสีกันสนิมเพิ่มความเป็นส่วนตัว",
+                    "ทาสีรองพื้นปูนเก่าและสีทับหน้าทนทานต่อแดดฝน"
+                ]
+            }
+            
+            
+        ];
+
+        // Multi-Page SPA Navigation
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            const target = document.getElementById('page-' + pageId);
+            if (target) target.classList.add('active');
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.getAttribute('data-nav') === pageId) {
+                    btn.className = 'nav-btn px-4 py-2 rounded-lg text-sm font-semibold transition bg-brand-yellow text-black shadow';
+                } else {
+                    btn.className = 'nav-btn px-4 py-2 rounded-lg text-sm font-medium transition text-gray-300 hover:text-white hover:bg-white/5';
+                }
+            });
+
+            document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+                if (btn.getAttribute('data-nav') === pageId) {
+                    btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-bold bg-brand-yellow text-black';
+                } else {
+                    btn.className = 'mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-white/10';
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        }
+
+        // Create Project Card HTML
+        function createProjectCardHTML(project) {
+            return `
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col group">
+                    <div class="relative h-56 overflow-hidden bg-black cursor-pointer" onclick="openProjectModal(${project.id})">
+                        <img src="${project.image}" 
+                             onerror="this.src='${project.fallback}'" 
+                             alt="${project.title}" 
+                             class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3.5 left-3.5 bg-brand-yellow text-black text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                            งาน${project.category}
+                        </span>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs text-brand-yellow font-medium mb-1.5">
+                                <i class="fas fa-map-marker-alt mr-1"></i> ${project.location}
+                            </div>
+                            <h3 class="font-bold text-lg text-white mb-2 group-hover:text-brand-yellow transition cursor-pointer" onclick="openProjectModal(${project.id})">
+                                ${project.title}
+                            </h3>
+                            <p class="text-sm text-gray-400 line-clamp-2 mb-4">${project.description}</p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex justify-between items-center">
+                            <button onclick="openProjectModal(${project.id})" class="text-brand-yellow hover:text-white font-bold text-xs uppercase tracking-wider transition">
+                                ดูรายละเอียด <i class="fas fa-arrow-right ml-1"></i>
+                            </button>
+                            <a href="https://line.me/ti/p/~infinish8" target="_blank" rel="noopener noreferrer" class="text-xs text-gray-300 hover:text-brand-yellow font-medium">
+                                <i class="fab fa-line text-[#06C755] mr-1"></i> ขอราคาแบบนี้
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderHomeFeatured() {
+            const container = document.getElementById('home-featured-grid');
+            if (container) {
+                container.innerHTML = projectsData.slice(0, 3).map(createProjectCardHTML).join('');
+            }
+        }
+
+        function filterPortfolio(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-brand-yellow text-black shadow transition';
+                } else {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-medium bg-white/5 text-gray-300 hover:bg-white/15 border border-white/10 transition';
+                }
+            });
+
+            const container = document.getElementById('portfolio-grid');
+            if (!container) return;
+            const filtered = category === 'all' ? projectsData : projectsData.filter(item => item.category === category);
+            container.innerHTML = filtered.map(createProjectCardHTML).join('');
+        }
+
+        let activeModalProject = null;
+        let activeModalGallery = [];
+        let activeModalSlideIndex = 0;
+        function renderModalSlide() {
+    if (!activeModalProject || activeModalGallery.length === 0) return;
+
+    const imgEl = document.getElementById('modal-img');
+    const currentSrc = activeModalGallery[activeModalSlideIndex];
+    const fallbackSrc = activeModalProject.fallback || `https://placehold.co/900x600/161616/FFD51C?text=${encodeURIComponent(activeModalProject.title)}`;
+
+    imgEl.onerror = function () {
+        this.onerror = null;
+        this.src = fallbackSrc;
+    };
+    imgEl.src = currentSrc;
+    imgEl.alt = `${activeModalProject.title} (${activeModalSlideIndex + 1}/${activeModalGallery.length})`;
+
+    const prevBtn = document.getElementById('modal-prev-btn');
+    const nextBtn = document.getElementById('modal-next-btn');
+    const counterEl = document.getElementById('modal-slide-counter');
+    const dotsEl = document.getElementById('modal-dots');
+
+    const hasMultiple = activeModalGallery.length > 1;
+    prevBtn.classList.toggle('hidden', !hasMultiple);
+    nextBtn.classList.toggle('hidden', !hasMultiple);
+    counterEl.classList.toggle('hidden', !hasMultiple);
+    dotsEl.classList.toggle('hidden', !hasMultiple);
+    dotsEl.classList.toggle('flex', hasMultiple);
+
+    if (hasMultiple) {
+        counterEl.textContent = `${activeModalSlideIndex + 1} / ${activeModalGallery.length}`;
+        dotsEl.innerHTML = activeModalGallery.map((_, idx) => {
+            const isActive = idx === activeModalSlideIndex;
+            return `<button type="button" onclick="goToModalSlide(${idx})" aria-label="รูปที่ ${idx + 1}" class="h-2.5 rounded-full transition-all ${isActive ? 'w-7 bg-brand-yellow' : 'w-2.5 bg-white/30 hover:bg-white/60'}"></button>`;
+        }).join('');
+    }
+}
+
+function changeModalSlide(step) {
+    if (activeModalGallery.length <= 1) return;
+    activeModalSlideIndex = (activeModalSlideIndex + step + activeModalGallery.length) % activeModalGallery.length;
+    renderModalSlide();
+}
+
+function goToModalSlide(index) {
+    if (index < 0 || index >= activeModalGallery.length) return;
+    activeModalSlideIndex = index;
+    renderModalSlide();
+}
+
+function openProjectModal(projectId) {
+    const project = projectsData.find(p => p.id === projectId);
+    if (!project) return;
+
+    activeModalProject = project;
+    activeModalGallery = Array.isArray(project.gallery) && project.gallery.length > 0
+        ? project.gallery
+        : [project.image];
+    activeModalSlideIndex = 0;
+
+    renderModalSlide();
+
+    document.getElementById('modal-category').textContent = 'งาน' + project.category;
+    document.getElementById('modal-location').textContent = project.location;
+    document.getElementById('modal-title').textContent = project.title;
+    document.getElementById('modal-desc').textContent = project.description;
+
+    const scopeList = document.getElementById('modal-scope');
+    scopeList.innerHTML = project.scope.map(item => `<li>${item}</li>`).join('');
+
+    document.getElementById('project-modal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeProjectModal() {
+    document.getElementById('project-modal').classList.add('hidden');
+    document.body.style.overflow = '';
+    activeModalProject = null;
+    activeModalGallery = [];
+    activeModalSlideIndex = 0;
+}
+
+        function closeModalOnBackdrop(event) {
+            if (event.target.id === 'project-modal') closeProjectModal();
+        }
+
+        function handleQuoteSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const service = document.getElementById('service-type').value;
+            const location = document.getElementById('customer-location').value.trim();
+            const details = document.getElementById('project-details').value.trim() || '-';
+
+            const summary = `สวัสดีครับ In Finish8 ต้องการขอประเมินราคาเบื้องต้น\n` +
+                            `• ชื่อติดต่อ: ${name}\n` +
+                            `• เบอร์โทร/LINE: ${phone}\n` +
+                            `• ประเภทงาน: ${service}\n` +
+                            `• พื้นที่หน้างาน: ${location}\n` +
+                            `• รายละเอียด: ${details}`;
+
+            document.getElementById('summary-text').textContent = summary;
+            document.getElementById('form-feedback').classList.remove('hidden');
+            document.getElementById('copy-status').textContent = '';
+        }
+
+        function copySummaryText() {
+            const text = document.getElementById('summary-text').textContent;
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                document.getElementById('copy-status').textContent = '✓ คัดลอกข้อความเรียบร้อยแล้ว กดเปิด LINE: infinish8 แล้ววางส่งได้เลยครับ';
+            } catch (err) {
+                document.getElementById('copy-status').textContent = 'กรุณาลากคลุมข้อความด้านบนเพื่อคัดลอกครับ';
+            }
+            document.body.removeChild(temp);
+        }
+
+        window.onload = function() {
+            renderHomeFeatured();
+            filterPortfolio('all');
+        };
+    </script>
+</body>
+</html>
